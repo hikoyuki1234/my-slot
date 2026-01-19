@@ -1,0 +1,6 @@
+streamlit
+pandas
+altair
+gdown
+extra-streamlit-components
+matplotlib
